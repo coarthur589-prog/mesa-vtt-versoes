@@ -1,0 +1,4 @@
+{
+  "index": "{\"channel\":\"dev\",\"version\":\"1.1.0\",\"date\":\"2026-12-17\",\"notes\":[\"A Távola Dev agora se atualiza: quando sai uma versão dela, aparece no topo da aba No ar.\",\"Avisos no celular quando uma versão é publicada ou quando um arquivo do ar falha. Ligue na aba No ar.\",\"O histórico também mostra as versões da Távola Dev.\"],\"files\":\"https://github.com/coarthur589-prog/mesa-vtt-versoes/releases/download/dev-v1.1.0\",\"android\":{\"file\":\"Tavola-dev.apk\",\"buildId\":\"1797533438298\",\"size\":5571890,\"sha512\":\"wLV6DSKg90hkNO3SuHYaUpgka8uq7feGP8n+BhQ1V43Q0I9iM3Zv+vaGQi+Jk8SmfIvI/fCPsKDNSbVmQswjHQ==\"}}",
+  "signature": "MEUCIE3wSntCdUTX1jq9xvJdTEOXjp/rmWCIHh7nza1EI/B0AiEA4584KHMYVTMfHpFPtDxhUQW+wcG7mfczJhx+JhgVCd8="
+}
