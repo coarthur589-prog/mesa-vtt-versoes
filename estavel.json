@@ -1,0 +1,4 @@
+{
+  "index": "{\"channel\":\"estavel\",\"version\":\"0.2.6\",\"date\":\"2026-12-17\",\"notes\":[\"Tokens da Forgotten Adventures em qualquer computador: na primeira mesa aberta, o programa leva ao site deles e, quando o pacote grátis termina de baixar, instala sozinho. Depois, o botão Importar tokens FA fica na Biblioteca.\"],\"files\":\"https://github.com/coarthur589-prog/mesa-vtt-versoes/releases/download/estavel-v0.2.6\",\"pc\":{\"file\":\"MesaVTT-instalador.exe\",\"size\":320310718,\"sha512\":\"b5Mp8LkTcUoE3JQ7bDaAYc4sdnnbaWXt2dCDT4pv1/qIV/ibIzrg+7Kj45e27c7akNHme88EmIYtxdWfRLHSRQ==\"},\"android\":{\"file\":\"MesaVTT.apk\",\"buildId\":\"1797511405948\",\"size\":18826590,\"sha512\":\"rptHwzzRu3Z3dw+lAxSe0q6xFztr+4HNbw9Qv/ZwoI0RwbUETpbY3ig3Vx2yLbVZliboGBKmGQGjda8VDBvq7Q==\"}}",
+  "signature": "MEYCIQCWb2RWDiK1MK0Ab7qjXAl/x2Byribf2/mN+knmPydQXAIhAJ5IfoFW3f1YNKCm0dGFKnMySSqCFb+F28ty/b81Wh0v"
+}
